@@ -1,0 +1,36 @@
+/* ==========================================
+   SPARETRACK - GLOBAL BACKGROUND
+   Abstract Waves Texture
+   ========================================== */
+
+body {
+  background-color: #e7b7ad;
+
+  background-image:
+    repeating-radial-gradient(
+      ellipse at 10% 15%,
+      transparent 0,
+      transparent 36px,
+      rgba(255, 255, 255, 0.1) 38px,
+      transparent 42px,
+      transparent 80px
+    ),
+    repeating-radial-gradient(
+      ellipse at 90% 85%,
+      transparent 0,
+      transparent 50px,
+      rgba(196, 62, 36, 0.08) 53px,
+      transparent 57px,
+      transparent 105px
+    ),
+    linear-gradient(135deg, #f6d9d3 0%, #e7b7ad 55%, #d99c91 100%);
+
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+}
+
+/* Area konten utama transparan agar tekstur terlihat */
+.st-content {
+  background: transparent;
+}

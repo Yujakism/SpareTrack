@@ -1,0 +1,147 @@
+/* =====================================
+   FORM TAMBAH STOK - SPARETRACK
+   ===================================== */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4e9e7;
+  color: #302b2a;
+  min-height: 100vh;
+}
+
+.stock-form-container {
+  max-width: 680px;
+  margin: 50px auto;
+  padding: 0 20px;
+}
+
+.back-link {
+  display: inline-block;
+  color: #c43e24;
+  font-weight: 600;
+  text-decoration: none;
+  margin-bottom: 20px;
+}
+
+.stock-form-card {
+  background: #fffefd;
+  padding: 35px;
+  border-radius: 18px;
+  border: 1px solid #ebddd9;
+  box-shadow: 0 8px 25px rgba(120, 60, 50, 0.07);
+}
+
+.stock-form-card h1 {
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #9a8f8c;
+  margin-bottom: 30px;
+}
+
+.form-group {
+  margin-bottom: 22px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 9px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #ebddd9;
+  border-radius: 9px;
+  font: inherit;
+  color: #302b2a;
+  background: #ffffff;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: 2px solid #f6d9d3;
+  border-color: #f06449;
+}
+
+.hint {
+  font-size: 13px;
+  color: #9a8f8c;
+  margin-bottom: 25px;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.btn-submit,
+.btn-cancel {
+  display: inline-block;
+  padding: 12px 20px;
+  border-radius: 9px;
+  text-decoration: none;
+  font: inherit;
+  cursor: pointer;
+}
+
+.btn-submit {
+  background: #f06449;
+  border: none;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.btn-submit:hover {
+  background: #c43e24;
+}
+
+.btn-cancel {
+  background: #f4e9e7;
+  color: #302b2a;
+}
+
+.error-box {
+  background: #fee2e2;
+  color: #b91c1c;
+  padding: 16px;
+  border-radius: 9px;
+  margin-bottom: 22px;
+}
+
+.error-box ul {
+  padding-left: 18px;
+}
+
+.error-box li {
+  margin-bottom: 5px;
+}
+
+@media (max-width: 600px) {
+  .stock-form-container {
+    margin: 25px auto;
+  }
+
+  .stock-form-card {
+    padding: 22px;
+  }
+
+  .form-actions {
+    flex-wrap: wrap;
+  }
+}

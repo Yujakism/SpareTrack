@@ -1,0 +1,27 @@
+
+# Konfigurasi database lokal
+/config/database.php
+
+# File rahasia
+.env
+.env.*
+!.env.example
+
+# File backup dan log
+*.log
+*.bak
+*.zip
+/backup/
+/backups/
+
+# Database SQL
+*.sql
+!/database/sparetrack.sql
+
+# File editor
+.vscode/
+.idea/
+
+# File sistem
+.DS_Store
+Thumbs.db

@@ -1,0 +1,54 @@
+/* =====================================
+   BARANG KELUAR - SPARETRACK
+   ===================================== */
+
+.stock-available,
+.stock-remaining {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+
+  padding: 16px;
+  margin-bottom: 22px;
+
+  border-radius: 10px;
+  background: #fff4f0;
+  border: 1px solid #f0b4a7;
+}
+
+.stock-available span,
+.stock-remaining span {
+  color: #744a40;
+  font-size: 14px;
+}
+
+.stock-available strong,
+.stock-remaining strong {
+  color: #c43e24;
+  font-size: 18px;
+}
+
+.stock-danger {
+  color: #dc2626 !important;
+}
+
+.development-note {
+  margin-top: 14px;
+  text-align: right;
+  color: #9a8f8c;
+  font-size: 12px;
+}
+
+.btn-submit:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+@media (max-width: 480px) {
+  .stock-available,
+  .stock-remaining {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

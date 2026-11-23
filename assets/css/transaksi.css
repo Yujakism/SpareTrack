@@ -1,0 +1,207 @@
+/* =====================================
+   HALAMAN TRANSAKSI SPARETRACK
+   ===================================== */
+
+.transaction-page {
+  padding: 30px;
+  min-width: 0;
+}
+
+.transaction-header {
+  margin-bottom: 26px;
+}
+
+.transaction-header h1 {
+  font-size: 26px;
+  color: #302b2a;
+  margin-bottom: 8px;
+}
+
+.transaction-header p {
+  color: #9a8f8c;
+  font-size: 14px;
+}
+
+.transaction-section {
+  background: #fffefd;
+  border: 1px solid #ebddd9;
+  border-radius: 16px;
+  padding: 24px;
+  min-width: 0;
+}
+
+/* Filter tanggal */
+.transaction-filter {
+  display: flex;
+  align-items: flex-end;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 28px;
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.filter-group label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #302b2a;
+}
+
+.filter-group input {
+  padding: 11px 14px;
+  border: 1px solid #ebddd9;
+  border-radius: 9px;
+  font: inherit;
+  color: #302b2a;
+  background: #ffffff;
+}
+
+.filter-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.filter-button,
+.reset-button {
+  padding: 11px 18px;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.filter-button {
+  background: #f06449;
+  border: none;
+  color: #ffffff;
+}
+
+.filter-button:hover {
+  background: #c43e24;
+}
+
+.reset-button {
+  background: #f4e9e7;
+  color: #744a40;
+}
+
+.reset-button:hover {
+  background: #f6d9d3;
+}
+
+/* Ringkasan */
+.transaction-summary {
+  margin-bottom: 18px;
+}
+
+.transaction-summary h2 {
+  font-size: 19px;
+  color: #302b2a;
+  margin-bottom: 6px;
+}
+
+.transaction-summary p {
+  color: #9a8f8c;
+  font-size: 13px;
+}
+
+/* Tabel transaksi */
+.transaction-table-wrap {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.transaction-table {
+  width: 100%;
+  min-width: 1250px;
+  border-collapse: collapse;
+}
+
+.transaction-table th,
+.transaction-table td {
+  padding: 13px 15px;
+  text-align: left;
+  border-bottom: 1px solid #f1e8e5;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.transaction-table th {
+  background: #f6d9d3;
+  color: #744a40;
+  font-weight: 700;
+}
+
+.transaction-table td {
+  color: #302b2a;
+}
+
+.transaction-table tbody tr:hover {
+  background: #fff4f0;
+}
+
+/* Label jenis transaksi */
+.transaction-badge {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.badge-in {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.badge-out {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+/* Pesan tidak ada transaksi */
+.empty-transaction {
+  padding: 45px 20px !important;
+  text-align: center !important;
+  color: #9a8f8c !important;
+  font-size: 14px !important;
+}
+
+/* Kolom keterangan */
+.transaction-notes {
+  white-space: normal !important;
+  min-width: 200px;
+  max-width: 300px;
+  overflow-wrap: anywhere;
+}
+
+.transaction-error {
+  background: #fee2e2;
+  color: #b91c1c;
+  padding: 14px;
+  border-radius: 9px;
+  margin-bottom: 20px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .transaction-page {
+    padding: 16px;
+  }
+
+  .transaction-section {
+    padding: 16px;
+  }
+
+  .transaction-filter {
+    align-items: stretch;
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,189 @@
+/* =====================================
+   SPARETRACK SIDEBAR
+   ===================================== */
+
+/* Layout dashboard */
+.st-layout {
+  display: grid;
+  grid-template-columns: 250px minmax(0, 1fr);
+  align-items: start;
+  min-height: 100vh;
+}
+.st-content {
+  min-width: 0;
+  width: 100%;
+  margin-left: 0;
+}
+/* Sidebar utama */
+.st-sidebar {
+  position: sticky;
+  top: 0;
+
+  height: 100vh;
+  height: 100dvh;
+
+  display: flex;
+  flex-direction: column;
+
+  overflow-y: auto;
+  overflow-x: hidden;
+
+  box-sizing: border-box;
+
+  padding: 28px 16px;
+
+  background: linear-gradient(180deg, #f06449 0%, #c43e24 100%);
+
+  color: #ffffff;
+  scrollbar-width: thin;
+  scrollbar-color: #f6d9d3 transparent;
+}
+
+/* Logo */
+.st-sidebar-brand {
+  padding: 8px 12px 30px;
+}
+
+.st-sidebar-brand h2 {
+  font-size: 24px;
+  font-weight: 700;
+  margin: 0 0 6px;
+}
+
+.st-sidebar-brand p {
+  font-size: 12px;
+  color: #ffe8e3;
+  margin: 0;
+}
+
+/* Navigasi */
+.st-sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.st-nav-heading {
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  font-weight: 700;
+
+  color: #ffe1da;
+
+  margin-top: 22px;
+  margin-bottom: 8px;
+  padding: 0 12px;
+}
+
+/* Item menu */
+.st-nav-link {
+  display: block;
+
+  padding: 13px 16px;
+  border-radius: 11px;
+
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 500;
+
+  text-decoration: none;
+
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.st-nav-link:hover {
+  background: rgba(255, 255, 255, 0.18);
+  transform: translateX(3px);
+}
+
+/* Menu aktif */
+.st-nav-link.is-active {
+  background: rgba(255, 255, 255, 0.92);
+  color: #c43e24;
+  font-weight: 700;
+}
+
+/* Menu bawah */
+.st-sidebar-bottom {
+  margin-top: auto;
+  padding-top: 28px;
+}
+
+/* Konten utama */
+.st-content {
+  min-width: 0;
+}
+
+/* Hilangkan offset dari layout sidebar lama */
+.st-layout > .st-content {
+  margin-left: 0;
+  width: auto;
+  max-width: none;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .st-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .st-sidebar {
+    position: static;
+    height: auto;
+    overflow: visible;
+  }
+
+  .st-sidebar-bottom {
+    margin-top: 16px;
+  }
+}
+
+/* =====================================
+   TOMBOL LOGOUT SIDEBAR
+   ===================================== */
+
+.st-sidebar-bottom form {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+
+.st-logout-btn {
+  display: block;
+  width: 100%;
+
+  padding: 13px 16px;
+
+  border: none;
+  border-radius: 11px;
+
+  background: transparent;
+  color: #ffffff;
+
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 500;
+
+  text-align: left;
+  text-decoration: none;
+
+  cursor: pointer;
+
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.st-logout-btn:hover {
+  background: rgba(255, 255, 255, 0.18);
+  transform: translateX(3px);
+}
+
+.st-logout-btn:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: 2px;
+}
