@@ -26,8 +26,20 @@ $activeDatabase = $pdo->query(
     "SELECT DATABASE()"
 )->fetchColumn();
 
-if ($activeDatabase !== "sparetrack_demo_db") {
-    exit("Reset dibatalkan: database tidak valid.\n");
+// Daftar database demo yang diizinkan
+$allowedDemoDatabases = [
+    "sparetrack_demo_db",
+    "yuzakism_sparetrack_demo_db"
+];
+
+// Memastikan reset hanya berjalan pada database demo
+if (!in_array($activeDatabase, $allowedDemoDatabases, true)) {
+    fwrite(
+        STDERR,
+        "Reset dibatalkan: database tidak valid.\n"
+    );
+
+    exit(1);
 }
 // =====================================
 // RESET DATABASE LOCK

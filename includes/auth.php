@@ -14,7 +14,14 @@ $activeDatabase = $pdo->query(
     "SELECT DATABASE()"
 )->fetchColumn();
 
-if ($activeDatabase !== "sparetrack_demo_db") {
+// Daftar database demo yang diizinkan
+$allowedDemoDatabases = [
+    "sparetrack_demo_db",
+    "yuzakism_sparetrack_demo_db"
+];
+
+// Validasi database aktif
+if (!in_array($activeDatabase, $allowedDemoDatabases, true)) {
     http_response_code(503);
     exit("Database demo tidak valid.");
 }
