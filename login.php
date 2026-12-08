@@ -107,39 +107,66 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
                     >
                 </div>
 
-                <div class="input-group password-group">
-                    <input
-                        type="password"
-                        id="password"
-                        name="password"
-                        placeholder="Password"
-                        autocomplete="current-password"
-                        required
-                    >
+                
+<div class="input-group password-group">
 
-                    <button
-                        type="button"
-                        class="toggle-password"
-                        id="togglePassword"
-                        aria-label="Tampilkan password"
-                        aria-pressed="false"
-                    >
-                        <svg
-                            viewBox="0 0 24 24"
-                            width="20"
-                            height="20"
-                            fill="none"
-                            stroke="currentColor"
-                            stroke-width="2"
-                            stroke-linecap="round"
-                            stroke-linejoin="round"
-                            aria-hidden="true"
-                        >
-                            <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/>
-                            <circle cx="12" cy="12" r="3"/>
-                        </svg>
-                    </button>
-                </div>
+    <input
+        type="password"
+        id="password"
+        name="password"
+        placeholder="Password"
+        autocomplete="current-password"
+        required
+    >
+
+    <button
+        type="button"
+        class="toggle-password"
+        id="togglePassword"
+        aria-label="Tampilkan password"
+        aria-pressed="false"
+    >
+
+        <!-- IKON MATA TERBUKA -->
+        <svg
+            class="password-icon icon-eye"
+            viewBox="0 0 24 24"
+            width="20"
+            height="20"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+        >
+            <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/>
+            <circle cx="12" cy="12" r="3"/>
+        </svg>
+
+        <!-- IKON MATA TERTUTUP -->
+        <svg
+            class="password-icon icon-eye-off"
+            viewBox="0 0 24 24"
+            width="20"
+            height="20"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+        >
+            <path d="M10.7 5.1A11.8 11.8 0 0 1 12 5c7 0 10 7 10 7a17 17 0 0 1-2 3"/>
+            <path d="M6.5 6.5C3.5 8.5 2 12 2 12s3.5 7 10 7a10 10 0 0 0 5.5-1.5"/>
+            <path d="M10 10a2.8 2.8 0 0 0 4 4"/>
+            <line x1="2" y1="2" x2="22" y2="22"/>
+        </svg>
+
+    </button>
+
+</div>
+
 
                 <button type="submit" class="login-button">
                     Login
