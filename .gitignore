@@ -17,7 +17,7 @@
 # Database SQL
 *.sql
 !/database/sparetrack.sql
-
+!/database/demo_seed.sql
 # File editor
 .vscode/
 .idea/

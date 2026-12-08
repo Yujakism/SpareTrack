@@ -7,9 +7,14 @@ require_once __DIR__ . "/config/database.php";
  * Hanya admin boleh menambah stok.
  * Sesuaikan nama session jika login.php kamu berbeda.
  */
-if (($_SESSION["role"] ?? "") !== "admin") {
+// Hak akses Admin dan Guest Demo
+if (!in_array(
+    $_SESSION["role"] ?? "",
+    ["admin", "demo"],
+    true
+)) {
     http_response_code(403);
-    exit("Akses ditolak. Hanya admin yang boleh menambah stok.");
+    exit("Akses ditolak.");
 }
 
 // Amankan output HTML

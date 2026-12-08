@@ -74,93 +74,38 @@ $menuSidebar = [
             </nav>
 
             <!-- LOGOUT -->
-            <div class="st-sidebar-bottom">
+           <div class="st-sidebar-bottom">
 
-                <form action="logout.php" method="POST" id="stLogoutForm">
-                    <input
-                        type="hidden"
-                        name="csrf_token"
-                        value="<?= htmlspecialchars(
-                            $_SESSION["csrf_logout"],
-                            ENT_QUOTES,
-                            "UTF-8"
-                        ) ?>"
-                    >
+            <a
+               href="https://github.com/Yujakism/SpareTrack"
+                target="_blank"
+                rel="noopener noreferrer"  
+                class="st-nav-link st-github-link">
 
-                    <button
-                        type="button"
-                        class="st-nav-link st-logout-btn"
-                       id="stLogoutTrigger">Keluar
-                    </button>
-                </form>
+                <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true">
+                <polyline points="16 18 22 12 16 6"/>
+                <polyline points="8 6 2 12 8 18"/>
+                </svg>
 
-            </div>
+                <span>View Source Code</span>
+
+            </a>
+
+        </div>
 
         </div>
 
     </div>
 
 </aside>
-
-<!-- LOGOUT CONFIRMATION MODAL -->
-
-<dialog
-    class="st-logout-modal"
-    id="stLogoutModal"
-    aria-labelledby="stLogoutTitle"
-    aria-describedby="stLogoutDescription"
->
-
-    <div class="st-logout-icon">
-
-        <svg
-            width="30"
-            height="30"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.8"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            aria-hidden="true"
-        >
-            <path d="M10 17l5-5-5-5"/>
-            <path d="M15 12H3"/>
-            <path d="M14 3h5a2 2 0 0 1 2 2v14
-                     a2 2 0 0 1-2 2h-5"/>
-        </svg>
-
-    </div>
-
-    <h2 id="stLogoutTitle">
-        Keluar dari akun?
-    </h2>
-
-    <p id="stLogoutDescription">
-        Apakah kamu yakin ingin keluar dari akun SpareTrack?
-    </p>
-
-    <div class="st-logout-actions">
-
-        <button
-            type="button"
-            class="st-logout-cancel"
-            id="stLogoutCancel"
-            autofocus
-        >
-            Batal
-        </button>
-
-        <button
-            type="submit"
-            form="stLogoutForm"
-            class="st-logout-confirm"
-        >
-            Ya, Keluar
-        </button>
-
-    </div>
-
-</dialog>
 
 <script src="assets/js/sidebar.js" defer></script>

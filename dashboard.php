@@ -185,8 +185,8 @@ $daftarStok = $stmtDaftarStok->fetchAll(
           content="width=device-width, initial-scale=1.0">
 
     <title>Dashboard - SpareTrack</title>
-
-   <link rel="stylesheet" href="assets/css/dashboard.css">
+    <link rel="stylesheet" href="assets/css/demo.css">
+    <link rel="stylesheet" href="assets/css/dashboard.css">
     <link rel="stylesheet" href="assets/css/sidebar.css">
 </head>
 

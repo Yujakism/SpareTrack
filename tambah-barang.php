@@ -4,7 +4,12 @@ require_once __DIR__ . "/includes/auth.php";
 require_once __DIR__ . "/config/database.php";
 
 // Hanya admin boleh menambahkan barang
-if (($_SESSION["role"] ?? "") !== "admin") {
+// Hak akses Admin dan Guest Demo
+if (!in_array(
+    $_SESSION["role"] ?? "",
+    ["admin", "demo"],
+    true
+)) {
     http_response_code(403);
     exit("Akses ditolak.");
 }

@@ -1,0 +1,179 @@
+/* =====================================
+   SPARETRACK MAINTENANCE PAGE
+   ===================================== */
+
+.maintenance-page {
+  margin: 0;
+
+  min-height: 100vh;
+  min-height: 100dvh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 24px;
+  box-sizing: border-box;
+
+  background-color: #f4e9e7;
+
+  font-family: Arial, sans-serif;
+}
+
+.maintenance-card {
+  width: 100%;
+  max-width: 430px;
+
+  box-sizing: border-box;
+
+  padding: 38px 32px;
+
+  background: #fffefd;
+  border-radius: 22px;
+
+  text-align: center;
+
+  box-shadow: 0 15px 45px rgba(90, 45, 35, 0.12);
+
+  animation: maintenanceIn 0.4s ease-out;
+}
+
+/* BRAND */
+
+.maintenance-brand {
+  font-size: 28px;
+  font-weight: 700;
+  color: #c43e24;
+}
+
+.maintenance-subtitle {
+  margin: 8px 0 30px;
+
+  font-size: 12px;
+  color: #88766f;
+}
+
+/* ICON */
+
+.maintenance-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 84px;
+  height: 84px;
+
+  margin: 0 auto 28px;
+
+  border-radius: 50%;
+
+  background: #f6d9d3;
+  color: #c43e24;
+}
+
+.maintenance-icon svg {
+  animation: maintenanceSpin 3s linear infinite;
+}
+
+/* CONTENT */
+
+.maintenance-card h1 {
+  margin: 0 0 15px;
+
+  font-size: 24px;
+  color: #302b2a;
+}
+
+.maintenance-description {
+  margin: 0 0 28px;
+
+  font-size: 14px;
+  line-height: 1.8;
+
+  color: #88766f;
+}
+
+/* BUTTON */
+
+.maintenance-button {
+  display: block;
+
+  padding: 15px;
+
+  border-radius: 11px;
+
+  background: #f06449;
+  color: #ffffff;
+
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.maintenance-button:hover {
+  background: #c43e24;
+}
+
+.maintenance-button:active {
+  transform: scale(0.97);
+}
+
+/* FOOTER */
+
+.maintenance-footer {
+  margin-top: 26px;
+
+  font-size: 11px;
+  color: #9a8f8c;
+}
+
+/* ANIMATION */
+
+@keyframes maintenanceSpin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes maintenanceIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 480px) {
+  .maintenance-card {
+    padding: 30px 22px;
+  }
+
+  .maintenance-card h1 {
+    font-size: 21px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .maintenance-card,
+  .maintenance-icon svg {
+    animation: none;
+  }
+
+  .maintenance-button {
+    transition: none;
+  }
+}

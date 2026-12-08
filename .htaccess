@@ -1,0 +1,21 @@
+# Mencegah directory listing
+
+Options -Indexes
+
+# Menentukan halaman utama
+
+DirectoryIndex index.php
+
+# Mengaktifkan rewrite engine
+
+RewriteEngine On
+
+# Melindungi folder internal
+
+RewriteRule ^(\.git|config|database|includes|scripts)(/|$) - [F,L,NC]
+
+# Melindungi file sensitif
+
+<FilesMatch "(?i)^(\.._|create_admin\.php|reset_admin\.php|._\.sql|._\.bak|._\.log|.\*\.ini)$">
+Require all denied
+</FilesMatch>

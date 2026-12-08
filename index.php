@@ -1,3 +1,6 @@
 <?php
 
-echo "Hello World";?>
+require_once __DIR__ . "/includes/auth.php";
+
+header("Location: dashboard.php");
+exit;

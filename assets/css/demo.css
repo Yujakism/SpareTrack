@@ -1,0 +1,73 @@
+/* =====================================
+   SPARETRACK PUBLIC DEMO BANNER
+   ===================================== */
+
+.st-demo-banner {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+
+  padding: 18px 20px;
+  margin-bottom: 24px;
+
+  background: #fce0d8;
+  border: 1px solid #eca99a;
+  border-radius: 14px;
+
+  box-sizing: border-box;
+}
+
+.st-demo-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 42px;
+  height: 42px;
+
+  flex-shrink: 0;
+
+  background: #f6c9bf;
+  color: #c43e24;
+
+  border-radius: 12px;
+}
+
+.st-demo-information h3 {
+  margin: 0 0 6px;
+
+  color: #c43e24;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.st-demo-information p {
+  margin: 0;
+
+  color: #805247;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  .st-demo-banner {
+    padding: 14px;
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+
+  .st-demo-icon {
+    width: 36px;
+    height: 36px;
+  }
+
+  .st-demo-information h3 {
+    font-size: 14px;
+  }
+
+  .st-demo-information p {
+    font-size: 12px;
+  }
+}

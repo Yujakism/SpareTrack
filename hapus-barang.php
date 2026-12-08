@@ -9,12 +9,15 @@ if ($_SERVER["REQUEST_METHOD"] !== "POST") {
     exit("Metode tidak diizinkan.");
 }
 
-// Hanya admin
-if (($_SESSION["role"] ?? "") !== "admin") {
+// Hak akses hapus barang
+if (!in_array(
+    $_SESSION["role"] ?? "",
+    ["admin", "demo"],
+    true
+)) {
     http_response_code(403);
     exit("Akses ditolak.");
 }
-
 // Validasi token CSRF
 $token = $_POST["csrf_token"] ?? null;
 
@@ -71,8 +74,8 @@ if (
 
 if (!$actorId) {
     http_response_code(403);
-    exit("Identitas admin tidak valid.");
-}
+    exit("Identitas pengguna tidak valid.");
+    }
 
 try {
     $pdo->beginTransaction();

@@ -365,3 +365,22 @@
     transition: none;
   }
 }
+/* PUBLIC DEMO GITHUB LINK */
+
+.st-github-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  background: rgba(255, 255, 255, 0.1);
+
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.st-github-link:hover {
+  background: rgba(255, 255, 255, 0.22);
+}
+
+.st-github-link svg {
+  flex-shrink: 0;
+}

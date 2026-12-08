@@ -3,8 +3,12 @@
 require_once __DIR__ . "/includes/auth.php";
 require_once __DIR__ . "/config/database.php";
 
-// Hanya admin yang boleh mengedit barang
-if (($_SESSION["role"] ?? "") !== "admin") {
+// Hak akses edit barang
+if (!in_array(
+    $_SESSION["role"] ?? "",
+    ["admin", "demo"],
+    true
+)) {
     http_response_code(403);
     exit("Akses ditolak.");
 }
@@ -217,7 +221,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
     }
 
     if (!$actorId) {
-        $errors[] = "Identitas admin tidak ditemukan.";
+        $errors[] = "Identitas pengguna tidak ditemukan.";
     }
 
     if (empty($errors)) {
