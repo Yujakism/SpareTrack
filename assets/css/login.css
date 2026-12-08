@@ -287,3 +287,48 @@ body {
     transition: none;
   }
 }
+
+/* =====================================
+   PASSWORD VISIBILITY ICON
+   ===================================== */
+
+#togglePassword .password-icon {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  pointer-events: none;
+}
+
+/* Kondisi awal */
+#togglePassword .icon-eye {
+  display: none;
+}
+
+#togglePassword .icon-eye-off {
+  display: block;
+}
+
+/* Warna ketika password terlihat */
+#togglePassword.is-visible {
+  color: #c43e24;
+}
+
+#togglePassword:focus-visible {
+  outline: 2px solid #c43e24;
+  outline-offset: 2px;
+}
+/* =====================================
+   PASSWORD ICON ANIMATION
+   ===================================== */
+
+#togglePassword .password-icon {
+  transform-origin: center;
+  transform-box: fill-box;
+  animation: none;
+}
+
+#togglePassword {
+  transition:
+    color 0.2s ease,
+    background-color 0.2s ease;
+}
